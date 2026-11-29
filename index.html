@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Rahul Waghmare - Cybersecurity Portfolio">
+  <title>Rahul Waghmare | Cybersecurity Portfolio</title>
+  <style>
+    :root {
+      --bg: #09070f;
+      --panel: #14101f;
+      --panel2: #1b1429;
+      --purple: #a855f7;
+      --purple2: #7c3aed;
+      --text: #f5f1fa;
+      --muted: #b9aec8;
+      --line: rgba(168,85,247,.25);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: radial-gradient(circle at 80% 0%, #241039 0, var(--bg) 38%);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { width: min(1050px, 90%); margin: auto; }
+    header {
+      position: sticky; top: 0; z-index: 10;
+      background: rgba(9,7,15,.92); backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--line);
+    }
+    nav { min-height: 68px; display: flex; align-items: center; justify-content: space-between; gap: 18px; }
+    .logo { font-weight: 800; letter-spacing: .5px; }
+    .logo span { color: var(--purple); }
+    .nav-links { display: flex; flex-wrap: wrap; gap: 18px; color: var(--muted); font-size: .92rem; }
+    .nav-links a:hover { color: #d8b4fe; }
+    .hero { padding: 92px 0 76px; }
+    .tag {
+      display: inline-block; color: #e9d5ff; background: rgba(168,85,247,.12);
+      border: 1px solid var(--line); padding: 6px 12px; border-radius: 30px;
+      font-size: .84rem; margin-bottom: 20px;
+    }
+    h1 { font-size: clamp(2.4rem, 7vw, 4.7rem); line-height: 1.08; letter-spacing: -2px; }
+    h1 span { color: var(--purple); }
+    .hero p { max-width: 690px; color: var(--muted); margin: 22px 0 28px; font-size: 1.05rem; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    .btn {
+      display: inline-block; padding: 11px 18px; border-radius: 8px;
+      background: var(--purple2); border: 1px solid var(--purple2); font-weight: 700;
+    }
+    .btn:hover { background: var(--purple); }
+    .btn.secondary { background: transparent; border-color: var(--line); color: #e9d5ff; }
+    section { padding: 55px 0; }
+    .section-title { font-size: 1.8rem; margin-bottom: 8px; }
+    .section-title span { color: var(--purple); }
+    .section-intro { color: var(--muted); margin-bottom: 25px; }
+    .grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 16px; }
+    .card {
+      background: linear-gradient(145deg, var(--panel2), var(--panel));
+      border: 1px solid var(--line); border-radius: 13px; padding: 22px;
+    }
+    .card h3 { margin-bottom: 9px; color: #eadcff; }
+    .card p, .card li { color: var(--muted); font-size: .96rem; }
+    .card ul { padding-left: 19px; }
+    .skills { display: flex; flex-wrap: wrap; gap: 10px; }
+    .skill {
+      background: #171020; color: #e9d5ff; border: 1px solid var(--line);
+      border-radius: 7px; padding: 8px 12px; font-size: .9rem;
+    }
+    .timeline { border-left: 2px solid var(--purple2); padding-left: 20px; display: grid; gap: 18px; }
+    .timeline-item { position: relative; }
+    .timeline-item:before {
+      content: ""; position: absolute; width: 10px; height: 10px; border-radius: 50%;
+      background: var(--purple); left: -26px; top: 8px;
+    }
+    .timeline-item h3 { font-size: 1.03rem; }
+    .timeline-item p { color: var(--muted); }
+    .contact-links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 18px; }
+    .contact-links a { color: #e9d5ff; border-bottom: 1px solid var(--purple); padding-bottom: 3px; }
+    footer { border-top: 1px solid var(--line); padding: 22px 0; color: var(--muted); text-align: center; font-size: .88rem; }
+    @media (max-width: 650px) {
+      nav { align-items: flex-start; flex-direction: column; padding: 14px 0; }
+      .nav-links { gap: 12px; font-size: .85rem; }
+      .hero { padding: 68px 0 55px; }
+      .grid { grid-template-columns: 1fr; }
+      section { padding: 42px 0; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="container">
+      <a class="logo" href="#home">RAHUL<span>.</span></a>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="tag">CYBERSECURITY • NETWORKING • LINUX</div>
+      <h1>Hi, I'm Rahul<br><span>Waghmare.</span></h1>
+      <p>
+        Cybersecurity enthusiast and B.Sc. IT graduate with knowledge of ethical hacking,
+        vulnerability assessment, web application security, network security and Linux.
+        I enjoy learning through hands-on labs, CTF challenges and practical projects.
+      </p>
+      <div class="actions">
+        <a class="btn" href="#projects">View My Projects</a>
+        <a class="btn secondary" href="#contact">Contact Me</a>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container">
+        <h2 class="section-title">About <span>Me</span></h2>
+        <p class="section-intro">
+          A quick introduction and the areas I am focused on.
+        </p>
+        <div class="card">
+          <p>
+            I am an IT graduate focused on building my career in cybersecurity.
+            My learning includes ethical hacking, VAPT, reconnaissance, web application
+            security, networking and Linux administration. I have practiced on TryHackMe
+            labs and taken part in CTF activities. I am looking for an entry-level
+            opportunity in Cybersecurity, SOC Analysis or VAPT where I can contribute
+            and continue improving my technical skills.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="container">
+        <h2 class="section-title">Technical <span>Skills</span></h2>
+        <p class="section-intro">Technologies and areas listed in my resume.</p>
+        <div class="skills">
+          <span class="skill">Vulnerability Assessment</span>
+          <span class="skill">Penetration Testing</span>
+          <span class="skill">Web Application Security</span>
+          <span class="skill">OSINT</span>
+          <span class="skill">Steganography</span>
+          <span class="skill">Network Routing & Switching</span>
+          <span class="skill">Subnetting</span>
+          <span class="skill">Firewall Configuration</span>
+          <span class="skill">Linux Administration</span>
+          <span class="skill">Kali Linux</span>
+          <span class="skill">Nmap</span>
+          <span class="skill">Gobuster</span>
+          <span class="skill">Metasploit</span>
+          <span class="skill">Burp Suite</span>
+          <span class="skill">Wireshark</span>
+          <span class="skill">Rust</span>
+          <span class="skill">Kotlin</span>
+          <span class="skill">Android Application Architecture</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="container">
+        <h2 class="section-title">Academic <span>Projects</span></h2>
+        <p class="section-intro">Selected projects from my resume.</p>
+        <div class="grid">
+          <article class="card">
+            <h3>Enterprise Network Design & Implementation</h3>
+            <p><strong>Role:</strong> Network Designer</p>
+            <ul>
+              <li>Designed a hierarchical network topology for a simulated multi-storey office.</li>
+              <li>Configured VLANs for HR, Sales and IT departments.</li>
+              <li>Implemented OSPF for dynamic routing between branch routers.</li>
+              <li>Used DHCP Snooping and switch Port Security to help prevent unauthorized access.</li>
+              <li>Tool: Cisco Packet Tracer.</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Online School Management System</h3>
+            <p><strong>Role:</strong> Designer & Developer</p>
+            <ul>
+              <li>Designed a system for student data and administrative management.</li>
+              <li>Implemented registration, login and role-based authentication.</li>
+              <li>Included student enrollment, attendance, fees and exam results.</li>
+              <li>Integrated a relational database with input validation and error handling.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="highlights">
+      <div class="container">
+        <h2 class="section-title">Certifications & <span>Highlights</span></h2>
+        <div class="grid">
+          <div class="card">
+            <h3>Certifications & Training</h3>
+            <ul>
+              <li>Certified Ethical Hacker (CEH v13 AI)</li>
+              <li>Cisco Certified Network Associate (CCNA 200-301)</li>
+              <li>Kali Linux training</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Achievements & Practice</h3>
+            <ul>
+              <li>Second Runner-up – Flag Forge 2.0 CTF Competition</li>
+              <li>Hands-on practice with TryHackMe labs</li>
+              <li>Experience with Cisco Packet Tracer and GitHub</li>
+              <li>Interest in cyber threat research and bug hunting</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="education">
+      <div class="container">
+        <h2 class="section-title">Education</h2>
+        <div class="timeline">
+          <div class="timeline-item">
+            <h3>Bachelor of Information Technology (B.Sc. IT)</h3>
+            <p>Shree D.D. Vispute College, Vichumbe, Panvel — University of Mumbai | 2023–2026</p>
+          </div>
+          <div class="timeline-item">
+            <h3>Diploma in Cyber Security</h3>
+            <p>YuHasPro, Institute of Technology, Nerul</p>
+          </div>
+          <div class="timeline-item">
+            <h3>HSC – Maharashtra Board</h3>
+            <p>N. N. Paliwala Jr. College, New Panvel | 2021–2023</p>
+          </div>
+          <div class="timeline-item">
+            <h3>SSC – Maharashtra Board</h3>
+            <p>K. A. Banthia School, New Mumbai | 2021</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <h2 class="section-title">Let's <span>Connect</span></h2>
+        <p class="section-intro">
+          I am interested in entry-level Cybersecurity, SOC Analyst and VAPT opportunities.
+        </p>
+        <div class="card">
+          <p><strong>Rahul Digambar Waghmare</strong></p>
+          <p>Panvel, Navi Mumbai, Maharashtra</p>
+          <div class="contact-links">
+            <a href="mailto:rahul5841w@gmail.com">Email</a>
+            <a href="tel:+919920954725">Phone</a>
+            <a href="https://www.linkedin.com/in/rahul-waghmare-91404b36b" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="https://github.com/Acid6445" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 Rahul Waghmare. Built with HTML & CSS.
+  </footer>
+</body>
+</html>
+
